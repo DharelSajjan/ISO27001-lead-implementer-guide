@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fvnknnDmN52IQYL3Xg7dXq5KuGPYMrs2+cfpuMi+gwI='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-bfrWktS4lUZAooFU2f3cC/Fg2m7vBdrB9AE1rSoD2Ao='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>ISO 27001 Lead Implementer Study Guide</title>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -270,7 +270,7 @@ a.pg { text-decoration-style: dotted; }
   .bars > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }
 .route { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; }
-/* Slide sections inside a lesson (Requirement, Explanation, Guidance, Methodology) */
+/* Sections inside a lesson (Requirement, Explanation, Guidance, Methodology) */
 .explain h4.sec { margin: 14px 0 2px; font-family: var(--display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
 .explain h4.sec:first-child { margin-top: 0; }
 .explain .fig { margin: 6px 0; }
@@ -402,9 +402,9 @@ const MODULES = [
     simple: `<p>An ISMS is the organization's "way of running" security: the rules, owners and routines that decide what to protect, how to protect it, and how to keep getting better at it. Tools like firewalls are only one part of it.</p>`,
     example: `<p>A 40-person accounting firm has antivirus and nightly backups, but nobody has decided which client data matters most, who owns it, or whether the backups actually restore. An ISMS adds those decisions, named owners and a regular review cycle around the tools the firm already has.</p>`,
     pages: "21–22", quote: "An ISMS is a systematic approach to establish, implement, operate, monitor, review, maintain and improve an organization's information security to achieve business objectives.", qp: "21",
-    q: { type: "mcq", kind: "Recall", prompt: "Which description best matches an ISMS as the deck defines it?",
+    q: { type: "mcq", kind: "Recall", prompt: "Which description best matches the definition of an ISMS?",
       options: [
-        ["A firewall and antivirus suite deployed across the network", false, "Technology is only part of it. The deck defines an ISMS as a managed set of policies, procedures, resources and activities."],
+        ["A firewall and antivirus suite deployed across the network", false, "Technology is only part of it. An ISMS is a managed set of policies, procedures, resources and activities."],
         ["A systematic, managed set of policies, procedures, resources and activities to establish, operate, monitor and improve information security", true, "This matches the course definition."],
         ["A one-time audit that certifies the organization as secure", false, "An ISMS is ongoing. It is maintained and continually improved, not done once."],
         ["A list of the 93 Annex A controls", false, "Annex A is a reference list of controls. The ISMS is the management system that selects and runs them."]
@@ -432,19 +432,19 @@ const MODULES = [
 <h4 class="sec">1.5 Benefits of an ISMS</h4>
 <p>Mainly a reduction of information security risk, by contributing:</p><ol type="a"><li>an aid to management in structuring its approach to security;</li><li>corporate risk governance, education and training;</li><li>promotion of globally accepted best practices;</li><li>a common language for information security;</li><li>competitiveness through ISO/IEC 27001 certification by an <b>accredited</b> certification body;</li><li>more stakeholder trust in the organization;</li><li>effective management of security investment.</li></ol>`,
     simple: `<p>An ISMS works when leaders visibly back it, it fits how the business already works, people are trained, and results are measured. It pays off in trust, clearer spending and a shared language.</p>`,
-    example: `<p>Two firms buy the same security tools. In the first, the CEO opens every quarterly security review and budgets for training. In the second, security is "IT's thing". The deck's success factors predict the first firm will get far more from the same tools.</p>`,
+    example: `<p>Two firms buy the same security tools. In the first, the CEO opens every quarterly security review and budgets for training. In the second, security is "IT's thing". The critical success factors predict that the first firm will get far more from the same tools.</p>`,
     pages: "26–28", quote: "Visible support and commitment from all levels of management, especially senior management.", qp: "26",
-    q: { type: "mcq", kind: "Recall", prompt: "Which of these does the deck list as a critical success factor?",
+    q: { type: "mcq", kind: "Recall", prompt: "Which of these is a critical success factor for an ISMS?",
       options: [
         ["Buying the most advanced security tools available", false, "Tools are not on the list. The factors are about alignment, leadership, risk understanding, training, incidents, continuity and measurement."],
         ["Visible support and commitment from all levels of management, especially senior management", true, "Listed as success factor c) in the course."],
-        ["Giving the IT department sole responsibility for security", false, "The deck stresses responsibilities across the organization, with top management keeping overall responsibility."],
-        ["Achieving certification within three months", false, "Speed of certification is not a success factor in the deck."]
+        ["Giving the IT department sole responsibility for security", false, "Security responsibilities sit across the organization, with top management keeping overall responsibility."],
+        ["Achieving certification within three months", false, "Speed of certification is not a success factor."]
       ] } },
   { id: "f4", clause: "", title: "How ISO/IEC 27001:2022 is organized",
     goal: "Find your way around the standard, Annex A and its companion documents.",
     body: `<h4 class="sec">1.6 The ISO/IEC 27001 family</h4>
-<ul><li><b>ISO/IEC 27001:2022</b>: the requirements (clauses 4–10) and <b>Annex A</b> with 93 controls.</li><li><b>ISO/IEC 27003:2017</b>: the ISMS guide, explaining the requirements. Most "Explanation" and "Guidance" slides in the course come from it.</li><li><b>ISO/IEC 27002:2022</b>: the guide to information security controls.</li></ul>
+<ul><li><b>ISO/IEC 27001:2022</b>: the requirements (clauses 4–10) and <b>Annex A</b> with 93 controls.</li><li><b>ISO/IEC 27003:2017</b>: the ISMS guide, explaining the requirements. Most of the course's explanation and guidance comes from it.</li><li><b>ISO/IEC 27002:2022</b>: the guide to information security controls.</li></ul>
 <h4 class="sec">Structure of ISO/IEC 27001:2022</h4>
 <p>Clauses 1 Purpose and scope, 2 Normative references, 3 Terms and definitions, then the requirements: 4 Context of the organization, 5 Leadership, 6 Planning, 7 Support, 8 Operation, 9 Performance evaluation, 10 Improvement.</p><p>Clauses 4–10 follow <b>Annex SL</b>, the high-level structure: simple shared language and identical statements for identical requirements, so organizations can integrate different management systems.</p>
 <h4 class="sec">1.7 ISO 27002:2022</h4>
@@ -462,7 +462,7 @@ const MODULES = [
     pages: "29–32", quote: "The adoption of a simple language that makes it easier for companies to integrate different management systems.", qp: "30",
     q: { type: "mcq", kind: "Recall", prompt: "How are the Annex A controls of ISO/IEC 27001:2022 organized?",
       options: [
-        ["114 controls in 14 domains", false, "That was the 2013 edition (background knowledge, not from the deck). The 2022 edition has 93 controls."],
+        ["114 controls in 14 domains", false, "That was the 2013 edition (background knowledge, not from the course). The 2022 edition has 93 controls."],
         ["93 controls in 4 themes", true, "Organizational 37, People 8, Physical 14, Technological 34."],
         ["93 controls in 7 themes, one per clause 4–10", false, "Clauses 4–10 are the management system requirements, not Annex A themes."],
         ["37 controls in 4 themes", false, "37 is the size of the Organizational theme alone."]
@@ -527,7 +527,7 @@ const MODULES = [
     example: `<p>A project manager starts writing policies before leadership has agreed to the project. Three months later the budget is cut and the scope changes, so most of the drafts are wasted. Approval first prevents that.</p>`,
     pages: "34–35", quote: "Management approval to initiate the ISMS project.", qp: "34",
     q: { type: "open", kind: "Explain", prompt: "In your own words: why does the route put management approval before scope or risk work?",
-      answer: `<p>Without management approval there is no mandate, authority or resources (people, budget, time) for the project. Top management also sets strategic direction, so scope and risk criteria depend on their decisions. In the deck, step 1 is "Management support" with a business case as its output, and the ISO 27003 phases begin with "Obtaining permission for the initialization of the ISMS project".</p>` } }
+      answer: `<p>Without management approval there is no mandate, authority or resources (people, budget, time) for the project. Top management also sets strategic direction, so scope and risk criteria depend on their decisions. In the general implementation steps, step 1 is "Management support" with a business case as its output, and the ISO 27003 phases begin with "Obtaining permission for the initialization of the ISMS project".</p>` } }
   ] },
 
 { id: "gap", num: "3", title: "Business case and gap analysis", phase: "Diagnosis", pages: "43–55",
@@ -637,7 +637,7 @@ const MODULES = [
     simple: `<p>Make a list of who cares about your security, inside and outside. Write down what each of them expects, and check the list again from time to time.</p>`,
     example: `<p>A payroll provider: customers expect confidentiality of salary data; the tax authority expects accurate, on-time filings (integrity, availability); its cloud host expects contract terms to be followed.</p>`,
     pages: "70–74", quote: "Stakeholder is a term that refers to individuals or organizations that may affect or be affected or perceived to be affected by a decision or activity of the organization.", qp: "71",
-    q: { type: "mcq", kind: "Recall", prompt: "Which of these is NOT on the deck's list of external stakeholders?",
+    q: { type: "mcq", kind: "Recall", prompt: "Which of these is NOT an external stakeholder?",
       options: [
         ["Regulators and legislators", false, "External."],
         ["Competitors", false, "External."],
@@ -647,7 +647,7 @@ const MODULES = [
   { id: "c4c", clause: "4.3", title: "What the scope must consider",
     goal: "Decide what has to be considered when setting the ISMS boundary.",
     body: `<h4 class="sec">At a glance</h4>
-<div class="fig"><div class="scroll"><table><tbody><tr><th>What the scope is</th><td>The <b>boundaries and applicability</b> of the ISMS: <b>where and for what</b> it applies, and where and for what it does not</td></tr><tr><th>Why it matters</th><td>It is the foundation for every other implementation activity. Changing it later costs considerable effort and money</td></tr><tr><th>Inputs</th><td>4.1 internal and external issues · 4.2 stakeholders and their requirements · the business activities to cover · their support functions · outsourced functions · interfaces and dependencies with other organizations</td></tr><tr><th>Who</th><td>A small, representative group of management drafts it; <b>top management approves</b> it</td></tr><tr><th>Output</th><td>A documented scope in three dimensions: <b>organizational + physical + technological (ICT)</b>, each with its limits and interfaces, plus a justification for any exclusion</td></tr><tr><th>PDCA</th><td>PLAN (clause 4)</td></tr></tbody></table></div><p class="cap">Summary of the course's 4.3 slides.</p></div>
+<div class="fig"><div class="scroll"><table><tbody><tr><th>What the scope is</th><td>The <b>boundaries and applicability</b> of the ISMS: <b>where and for what</b> it applies, and where and for what it does not</td></tr><tr><th>Why it matters</th><td>It is the foundation for every other implementation activity. Changing it later costs considerable effort and money</td></tr><tr><th>Inputs</th><td>4.1 internal and external issues · 4.2 stakeholders and their requirements · the business activities to cover · their support functions · outsourced functions · interfaces and dependencies with other organizations</td></tr><tr><th>Who</th><td>A small, representative group of management drafts it; <b>top management approves</b> it</td></tr><tr><th>Output</th><td>A documented scope in three dimensions: <b>organizational + physical + technological (ICT)</b>, each with its limits and interfaces, plus a justification for any exclusion</td></tr><tr><th>PDCA</th><td>PLAN (clause 4)</td></tr></tbody></table></div><p class="cap">Summary of clause 4.3.</p></div>
 <h4 class="sec">Requirement</h4>
 <p>The organization determines the boundaries and applicability of the ISMS to establish its scope.</p>
 <h4 class="sec">Explanation</h4>
@@ -663,7 +663,7 @@ const MODULES = [
         ["Ignore HR and the data centre, since they are outside the service", false, "Support functions and outsourced functions are explicitly listed as factors to consider."],
         ["Consider those dependencies and identify the interfaces when setting the boundary", true, "The scope must consider support functions, outsourced functions and their interfaces."],
         ["Scope the whole company, because partial scopes are not allowed", false, "A scope can be a single service or process."],
-        ["Exclude them; exclusions need no justification", false, "The deck's method asks for a justification of any exclusions."]
+        ["Exclude them; exclusions need no justification", false, "Any exclusion from the scope needs a justification."]
       ] } },
   { id: "c4d", clause: "4.3–4.4", title: "How to set and document the scope",
     goal: "Follow the multi-stage scoping method and the three scope dimensions.",
@@ -700,7 +700,7 @@ const MODULES = [
     simple: `<p>Leaders can hand out tasks, but not the accountability. They pay for it, talk about it, ask for reports, and back the people doing the work.</p>`,
     example: `<p>The CEO appoints a CISO and says, "Security is your problem now." Under 5.1, the CEO still owns the outcome and must keep providing resources and reviewing results.</p>`,
     pages: "97–103", quote: "Top management may delegate authority in the organization and provide resources to actually execute information security and ISMS related activities but still retains overall responsibility.", qp: "99",
-    q: { type: "mcq", kind: "Apply", prompt: "A CEO appoints a CISO and announces: \"Information security is entirely the CISO's responsibility from now on.\" What does the deck say about this?",
+    q: { type: "mcq", kind: "Apply", prompt: "A CEO appoints a CISO and announces: \"Information security is entirely the CISO's responsibility from now on.\" Is this acceptable under clause 5.1?",
       options: [
         ["It's correct: delegating to a qualified CISO meets 5.1", false, "Delegating authority is allowed, but overall responsibility can't be handed over."],
         ["Authority can be delegated, but top management keeps overall responsibility", true, "This is stated directly in the course."],
@@ -710,7 +710,7 @@ const MODULES = [
   { id: "c5b", clause: "5.2", title: "What the security policy is and is not",
     goal: "Tell a policy statement apart from a standard or procedure.",
     body: `<h4 class="sec">At a glance</h4>
-<div class="fig"><div class="scroll"><table><tbody><tr><th>Who establishes it</th><td><b>Top management</b></td></tr><tr><th>Main purpose</th><td>To give the organization <b>direction and management support</b> for information security</td></tr><tr><th>What it describes</th><td>The <b>strategic importance of the ISMS</b> for the organization and its real security needs; it directs the security activities</td></tr><tr><th>Inputs</th><td>The organization's <b>purposes and high-level objectives</b>, its strategies, its structure and processes; <b>stakeholder needs</b>, both internal and external; the target group; the requirements of higher-level policies; mission, vision and principles</td></tr><tr><th>Must contain</th><td>Security objectives <b>or</b> the framework for setting them; commitment to meet security requirements; commitment to continual improvement</td></tr><tr><th>Form</th><td><b>Documented information</b> in any format; standalone or part of a wider management-system policy</td></tr><tr><th>Audience</th><td>Everyone in the ISMS scope; external stakeholders as top management decides, with no confidential information</td></tr><tr><th>Level of detail</th><td>Brief, high-level intent and direction. Not a standard or procedure, no technologies</td></tr><tr><th>PDCA</th><td>PLAN (clause 5)</td></tr></tbody></table></div><p class="cap">Summary of the course's 5.2 slides.</p></div>
+<div class="fig"><div class="scroll"><table><tbody><tr><th>Who establishes it</th><td><b>Top management</b></td></tr><tr><th>Main purpose</th><td>To give the organization <b>direction and management support</b> for information security</td></tr><tr><th>What it describes</th><td>The <b>strategic importance of the ISMS</b> for the organization and its real security needs; it directs the security activities</td></tr><tr><th>Inputs</th><td>The organization's <b>purposes and high-level objectives</b>, its strategies, its structure and processes; <b>stakeholder needs</b>, both internal and external; the target group; the requirements of higher-level policies; mission, vision and principles</td></tr><tr><th>Must contain</th><td>Security objectives <b>or</b> the framework for setting them; commitment to meet security requirements; commitment to continual improvement</td></tr><tr><th>Form</th><td><b>Documented information</b> in any format; standalone or part of a wider management-system policy</td></tr><tr><th>Audience</th><td>Everyone in the ISMS scope; external stakeholders as top management decides, with no confidential information</td></tr><tr><th>Level of detail</th><td>Brief, high-level intent and direction. Not a standard or procedure, no technologies</td></tr><tr><th>PDCA</th><td>PLAN (clause 5)</td></tr></tbody></table></div><p class="cap">Summary of clause 5.2.</p></div>
 <h4 class="sec">Requirement</h4>
 <p>Top management establishes an information security policy.</p>
 <h4 class="sec">Explanation</h4>
@@ -728,7 +728,7 @@ const MODULES = [
     pages: "104–108, 124", quote: "It should NOT indicate how any specific work or control will be performed.", qp: "124",
     q: { type: "mcq", kind: "Apply", prompt: "Which sentence belongs in the information security policy itself?",
       options: [
-        ["\"Management commits to meeting applicable information security requirements and to continually improving the ISMS.\"", true, "A high-level statement of commitment, which the deck says the policy should contain."],
+        ["\"Management commits to meeting applicable information security requirements and to continually improving the ISMS.\"", true, "A high-level statement of commitment, which the policy should contain."],
         ["\"All laptops must use BitLocker with AES-256 encryption.\"", false, "This names a specific technology. A policy does not."],
         ["\"Firewall rule 14 allows inbound traffic on port 443 only.\"", false, "This is configuration detail for a procedure or standard."],
         ["\"Backups run at 02:00 every night to the NAS.\"", false, "This describes how a control works, which a policy should not."]
@@ -747,9 +747,9 @@ const MODULES = [
 <ol><li>List <b>internal needs</b> (for example shareholders, employees).</li><li>List <b>external needs</b> (requirements, regulations and legislation, market forces).</li><li>Score the relationship between each need and each candidate guideline from 1 to 5, add the scores; the highest-scoring guidelines become the policy statements.</li><li>Review the mission, vision and principles for any security guideline not yet covered.</li><li>Write the policy.</li></ol><p>Drafting recommendations: state what is to be done and the guideline employees, contractors and third parties follow, aligned with strategy and scope; say whom it applies to; list exceptions and to whom they apply; reference supporting regulations; name contacts for questions and the person who authorizes it; describe how it is changed; state the consequences of breaching it; give the effective date.</p>`,
     simple: `<p>One umbrella security policy, with smaller topic policies under it. To write it, list what everyone needs, score which statements matter most, and keep the top ones.</p>`,
     example: "",
-    note: `<p>The deck lists "Login" next to Annex A control 8.15. In the published standard 8.15 is <i>Logging</i>; this looks like a translation slip.</p>`,
+    note: `<p>The course material lists "Login" next to Annex A control 8.15. In the published standard, 8.15 is <i>Logging</i>.</p>`,
     pages: "109–123", quote: "Establish the degree of relationship that each one of them has, valuing it on a scale of 1 to 5 (5 being the highest value), then add them up and the most representative values correspond to guidelines or phrases that should make up the Policy.", qp: "120",
-    q: { type: "mcq", kind: "Recall", prompt: "In the deck's drafting method, how are the policy statements chosen?",
+    q: { type: "mcq", kind: "Recall", prompt: "In the policy drafting method, how are the policy statements chosen?",
       options: [
         ["Copied from the Annex A control titles", false, "Annex A informs topic-specific policies, but the method starts from stakeholder needs."],
         ["Each guideline is scored 1–5 against each need; the highest totals become statements", true, "This is the course's relationship-scoring step."],
@@ -777,7 +777,7 @@ const MODULES = [
   { id: "c6o", clause: "6.1.2–6.1.3", title: "The course's risk management model, step by step",
     goal: "Follow the course's risk methodology from criteria to risk owner approval, and name the output of each step.",
     body: `<p>The course gives the Lead Implementer one key skill in this module: <b>design and apply a risk management model</b>, including risk assessment and risk treatment planning. The model follows <b>ISO 31000</b>: scope, context and criteria → risk assessment (identification, analysis, evaluation) → risk treatment. <b>Communication and consultation</b>, <b>follow-up and review</b>, and <b>recording and reporting</b> run alongside every step.</p><p>The course's methodology turns this into numbered steps. The table maps each step to the clause it satisfies and the output it produces.</p>`,
-    diagram: `<div class="fig"><div class="scroll"><table><thead><tr><th>Step</th><th>Course methodology</th><th>Clause</th><th>Output</th></tr></thead><tbody><tr><td>1</td><td><b>Establish the criteria</b>: from the context (4.1), the scope and the stakeholders (4.2), set consequence and probability criteria, a method to combine them into a risk level, the <b>maximum acceptable risk level</b>; criteria authorized by management</td><td>6.1.2 a), b)</td><td>Risk methodology and acceptance criteria</td></tr><tr><td>2</td><td><b>Risk identification</b>: event-based and/or asset–threat–vulnerability approach; name the risk owners</td><td>6.1.2 c)</td><td>Asset inventory, list of risks with owners</td></tr><tr><td>3</td><td><b>Risk analysis</b>: consequences and probability give the risk level</td><td>6.1.2 d)</td><td>Risk levels</td></tr><tr><td>4</td><td><b>Risk evaluation</b>: compare each level with the acceptance criteria</td><td>6.1.2 e)</td><td>List of risks in order of priority</td></tr><tr><td>5</td><td><b>Risk treatment</b>: choose an option for each risk (avoid, assume, modify, share, retain)</td><td>6.1.3 a)</td><td>Treatment option per risk</td></tr><tr><td>6</td><td><b>Define controls</b> needed to carry out the options</td><td>6.1.3 b)</td><td>Control list linked to risks</td></tr><tr><td>7</td><td><b>Compare controls</b> with Annex A so none is overlooked</td><td>6.1.3 c)</td><td>Checked control list</td></tr><tr><td>8</td><td><b>Generate the SoA</b></td><td>6.1.3 d)</td><td>Statement of Applicability</td></tr><tr><td>9</td><td><b>Design the risk treatment plan</b></td><td>6.1.3 e)</td><td>Risk treatment plan</td></tr><tr><td>10</td><td><b>Obtain the risk owners' approval</b> and record acceptance of residual risk</td><td>6.1.3 f)</td><td>Signed approval</td></tr></tbody></table></div><p class="cap">Steps from the course's risk methodology slides. Clause letters checked against ISO/IEC 27001:2022, which matches the course here. All steps and results are kept as documented information.</p></div>`,
+    diagram: `<div class="fig"><div class="scroll"><table><thead><tr><th>Step</th><th>Course methodology</th><th>Clause</th><th>Output</th></tr></thead><tbody><tr><td>1</td><td><b>Establish the criteria</b>: from the context (4.1), the scope and the stakeholders (4.2), set consequence and probability criteria, a method to combine them into a risk level, the <b>maximum acceptable risk level</b>; criteria authorized by management</td><td>6.1.2 a), b)</td><td>Risk methodology and acceptance criteria</td></tr><tr><td>2</td><td><b>Risk identification</b>: event-based and/or asset–threat–vulnerability approach; name the risk owners</td><td>6.1.2 c)</td><td>Asset inventory, list of risks with owners</td></tr><tr><td>3</td><td><b>Risk analysis</b>: consequences and probability give the risk level</td><td>6.1.2 d)</td><td>Risk levels</td></tr><tr><td>4</td><td><b>Risk evaluation</b>: compare each level with the acceptance criteria</td><td>6.1.2 e)</td><td>List of risks in order of priority</td></tr><tr><td>5</td><td><b>Risk treatment</b>: choose an option for each risk (avoid, assume, modify, share, retain)</td><td>6.1.3 a)</td><td>Treatment option per risk</td></tr><tr><td>6</td><td><b>Define controls</b> needed to carry out the options</td><td>6.1.3 b)</td><td>Control list linked to risks</td></tr><tr><td>7</td><td><b>Compare controls</b> with Annex A so none is overlooked</td><td>6.1.3 c)</td><td>Checked control list</td></tr><tr><td>8</td><td><b>Generate the SoA</b></td><td>6.1.3 d)</td><td>Statement of Applicability</td></tr><tr><td>9</td><td><b>Design the risk treatment plan</b></td><td>6.1.3 e)</td><td>Risk treatment plan</td></tr><tr><td>10</td><td><b>Obtain the risk owners' approval</b> and record acceptance of residual risk</td><td>6.1.3 f)</td><td>Signed approval</td></tr></tbody></table></div><p class="cap">Steps from the course's risk methodology. Clause letters checked against ISO/IEC 27001:2022, which matches the course here. All steps and results are kept as documented information.</p></div>`,
     simple: `<p>Set the rules for judging risk (including what's acceptable). Find the risks and who owns them. Rate them and sort them. Decide what to do about each one and which controls to use. Check the controls against Annex A, write the SoA and the treatment plan, and get the risk owners to sign. Then set objectives and plan any changes.</p>`,
     example: "",
     pages: "130–207", quote: "Information security risk treatment is the overall process of selecting risk treatment options, determining the appropriate controls to implement those options, formulating a risk treatment plan, and obtaining approval of the risk treatment plan from the risk owners.", qp: "176",
@@ -807,7 +807,7 @@ const MODULES = [
     pages: "135–143", quote: "Emphasizes that information security risk management is the central element of an ISMS.", qp: "137",
     q: { type: "mcq", kind: "Apply", prompt: "\"Top management shows little commitment to the ISMS.\" Which category of risk is this?",
       options: [
-        ["A risk to the ISMS as a whole, handled under 6.1.1", true, "The deck gives management commitment as an example of category (a)."],
+        ["A risk to the ISMS as a whole, handled under 6.1.1", true, "Management commitment is an example of a risk to the ISMS as a whole (category a)."],
         ["An information security risk, handled under 6.1.2", false, "6.1.2 covers loss of confidentiality, integrity and availability of information."],
         ["A nonconformity under clause 10", false, "It's a risk to plan for. It becomes a nonconformity only if a requirement is actually not met."],
         ["A technical vulnerability", false, "Vulnerabilities are weaknesses exploited by threats against assets."]
@@ -828,7 +828,7 @@ const MODULES = [
     pages: "144–155", quote: "the results are the same when different people assess risks in the same context", qp: "152",
     q: { type: "mcq", kind: "Explain", prompt: "Why must risk assessments produce consistent, valid and comparable results?",
       options: [
-        ["So the certification body can reuse your results", false, "Auditors check the process, but this isn't the reason the deck gives."],
+        ["So the certification body can reuse your results", false, "Auditors check the process, but this isn't why it must be repeatable."],
         ["So different assessors reach the same result in the same context, and changes in risk over time can be seen", true, "This is the course's explanation."],
         ["So every risk gets the same rating", false, "Consistency means the same method gives the same result, not that all risks are equal."],
         ["So you only need to assess once", false, "Assessments are repeated at planned intervals and on change (8.2)."]
@@ -895,7 +895,7 @@ const MODULES = [
       options: [
         ["Avoid", false, "You keep doing the activity; the risk source isn't removed."],
         ["Modify", false, "Insurance doesn't change the likelihood of an attack."],
-        ["Share", true, "Insurance is the deck's first example of sharing risk."],
+        ["Share", true, "Insurance is the classic example of sharing risk."],
         ["Retain", false, "Retaining means accepting the risk without passing any of it on."]
       ] } },
   { id: "c6f", clause: "6.1.3", title: "Annex A and the Statement of Applicability",
@@ -993,7 +993,7 @@ const MODULES = [
         ["The information security policy", false, "Required."],
         ["Their contribution to the ISMS's effectiveness", false, "Required."],
         ["The implications of not conforming", false, "Required."],
-        ["The detailed technical configuration of every control", true, "The deck says most staff need what affects their role, not full detail."]
+        ["The detailed technical configuration of every control", true, "Most staff need to know what affects their role, not the full detail."]
       ] } },
   { id: "c7c", clause: "7.4", title: "Communication",
     goal: "Plan what to communicate, when, with whom and how.",
@@ -1009,7 +1009,7 @@ const MODULES = [
     pages: "223–227", quote: "who can communicate externally and internally (e.g., in special cases such as a data breach), assign specific roles with appropriate authority.", qp: "226",
     q: { type: "mcq", kind: "Apply", prompt: "After a data breach, a helpdesk technician posts the details on social media. Which part of 7.4 was missing?",
       options: [
-        ["Defined roles with the authority to communicate externally", true, "The deck calls for naming who may communicate, especially in a breach."],
+        ["Defined roles with the authority to communicate externally", true, "The plan must name who may communicate, especially in a breach."],
         ["A larger awareness budget", false, "Awareness helps, but the direct gap is who is authorized to speak."],
         ["An updated risk acceptance criterion", false, "That belongs to 6.1.2, not communication."],
         ["Stronger encryption", false, "This is a communication failure, not a technical one."]
@@ -1123,7 +1123,7 @@ const MODULES = [
 <div class="stdchk"><span class="tag">Checked against ISO/IEC 27001:2022</span><p>The standard (9.2.2) adds that the programme includes frequency, methods, responsibilities, planning requirements and reporting; considers the importance of the processes and previous audit results; and that <b>documented information must be available as evidence of the programme's implementation and of the audit results</b>.</p></div>`,
     simple: `<p>The programme is the yearly calendar of audits. The plan is the agenda for one audit. The criteria are the rulebook the auditor checks against.</p>`,
     example: "",
-    note: `<p>The deck recommends <b>ISO 19011:2018</b> for detailed guidance on auditing management systems.</p>`,
+    note: `<p><b>ISO 19011:2018</b> gives detailed guidance on auditing management systems.</p>`,
     pages: "270–282", quote: "audit criteria describe what auditors expect to find.", qp: "272",
     q: { type: "mcq", kind: "Recall", prompt: "What are audit criteria?",
       options: [
@@ -1186,7 +1186,7 @@ const MODULES = [
     pages: "298–301", quote: "Information security incidents do not necessarily imply that a nonconformity exists, but they can be an indicator of a nonconformity.", qp: "301",
     q: { type: "mcq", kind: "Apply", prompt: "A phishing email reaches inboxes. Staff report it exactly as the procedure says and it is contained in minutes. Is this automatically a nonconformity?",
       options: [
-        ["Yes, every incident is a nonconformity", false, "The deck says incidents don't necessarily imply a nonconformity."],
+        ["Yes, every incident is a nonconformity", false, "Incidents don't necessarily imply a nonconformity."],
         ["No. An incident isn't automatically a nonconformity, though it's worth analysing", true, "Here the controls and procedure worked as designed."],
         ["Yes, because a control failed to block the email", false, "No control is perfect. The procedure for this case was followed and worked."],
         ["Only if a customer complains", false, "Complaints are one way to find nonconformities, not the definition of one."]
@@ -1229,8 +1229,8 @@ MODULES.unshift({ id: "role", num: "0", title: "Your role as implementer", phase
   cards: [
   { id: "y1", clause: "", title: "What a lead implementer does",
     goal: "Separate what you lead from what others must decide.",
-    body: `<p>The deck lists <b>coordinating the establishment, implementation, performance reporting and improvement of the ISMS</b> as a security activity that needs a person with assigned responsibility and authority. That person is normally in a support role. This is the lead implementer's job.</p>
-<p>The deck adds specific expectations of the lead implementer:</p>
+    body: `<p>Clause 5.3 lists <b>coordinating the establishment, implementation, performance reporting and improvement of the ISMS</b> as a security activity that needs a person with assigned responsibility and authority. That person is normally in a support role. This is the lead implementer's job.</p>
+<p>As a lead implementer you are also expected to:</p>
 <ul><li>understand the full path of an ISMS implementation (every module objective says so);</li>
 <li>be able to include risk assessment and risk treatment planning in your work;</li>
 <li>make sure no necessary control is overlooked when comparing against Annex A.</li></ul>
@@ -1245,7 +1245,7 @@ MODULES.unshift({ id: "role", num: "0", title: "Your role as implementer", phase
     q: { type: "mcq", kind: "Apply", prompt: "Which of these decisions belongs to someone other than the lead implementer?",
       options: [
         ["Accepting the residual risk in the risk treatment plan", true, "Risk owners approve the plan and accept residual risk."],
-        ["Checking the selected controls against Annex A so none are overlooked", false, "The deck names this as the lead implementer's job."],
+        ["Checking the selected controls against Annex A so none are overlooked", false, "This is the lead implementer's job."],
         ["Coordinating ISMS implementation and performance reporting", false, "This is the coordinating role described in the course."],
         ["Drafting the risk assessment methodology for approval", false, "You draft it; management approves the acceptance criteria."]
       ] } },
@@ -1263,14 +1263,14 @@ MODULES.unshift({ id: "role", num: "0", title: "Your role as implementer", phase
 <li><b>Design monitoring, measurement, analysis and evaluation</b>, and know the parts of an internal audit.</li>
 <li><b>Act on nonconformities</b>.</li></ol>
 <p>Notice the verbs: <i>design, apply, create, act</i>. The exam tests whether you can do the work, not only whether you can recite the clauses.</p>`,
-    simple: `<p>Ten things you must be able to do, from understanding the standard to fixing nonconformities. Risk management, scope and policy carry the most weight in the deck.</p>`,
+    simple: `<p>Ten things you must be able to do, from understanding the standard to fixing nonconformities. Risk management, scope and policy carry the most weight.</p>`,
     example: "",
     pages: "20, 34, 44, 58, 94, 132, 210, 244, 262, 295", quote: "should be able to design and apply a risk management model.", qp: "132",
     q: { type: "open", kind: "Recall", prompt: "Without looking, list as many of the ten learning outcomes as you can. Then compare.",
       answer: `<p>(1) Know what an ISMS is and how the standard is structured; (2) the implementation path; (3) business case and diagnosis; (4) design the scope; (5) design the policy; (6) design and apply a risk management model; (7) create a training and awareness programme; (8) design, plan, implement and control processes; (9) design monitoring and measurement, and know internal audit; (10) act on nonconformities. Lessons for any you missed are in modules 1–10.</p>` } },
   { id: "y3", clause: "", title: "The golden thread: how the clauses connect",
     goal: "Trace how each clause's output becomes the next clause's input.",
-    body: `<p>Exam questions often ask what comes next, or what has to be revisited when something changes. Both get easier once you see the ISMS as a chain of outputs, each feeding the next. Every link below is stated in the deck.</p>`,
+    body: `<p>Exam questions often ask what comes next, or what has to be revisited when something changes. Both get easier once you see the ISMS as a chain of outputs, each feeding the next. Every link below follows from the requirements.</p>`,
     diagram: `<div class="fig"><div class="flow">
 <div class="st"><b>4.1 Issues</b> and <b>4.2 Stakeholder requirements</b></div><div class="ar">↓ used in 4.3, 6.1 and 9.3</div>
 <div class="st"><b>4.3 Scope</b>: what the ISMS covers</div><div class="ar">↓ scope and context frame the risk criteria</div>
@@ -1298,7 +1298,7 @@ MODULES.unshift({ id: "role", num: "0", title: "Your role as implementer", phase
 /* ---------- Implementer panel for every lesson (study guidance) ---------- */
 const IMPL = {
   y1: { do: "Coordinate the whole ISMS project and report on it. Prepare what others must decide, and get their decision on record.", trap: "Answers where the implementer approves the policy, accepts risk or audits their own work are almost always wrong." },
-  y2: { do: "Use the ten learning outcomes as your revision checklist.", trap: "The deck gives most space to risk management. Expect many questions there." },
+  y2: { do: "Use the ten learning outcomes as your revision checklist.", trap: "Risk management gets the most coverage. Expect many questions there." },
   y3: { do: "When anything changes, trace forward along the chain and update each output that depends on it.", trap: "\"What should the implementer do next?\" questions follow this order." },
   f1: { do: "Explain to leadership that an ISMS is a management system, not a tool purchase.", trap: "An ISMS is continual (establish, implement, operate, monitor, review, maintain, improve). Answers describing a one-time project or a technology are wrong." },
   f2: { do: "Use confidentiality, integrity and availability as the yardstick for valuing assets and identifying risks.", trap: "In 6.1.2, information security risks are risks of losing confidentiality, integrity or availability." },
@@ -1534,7 +1534,7 @@ const TRAPS = [
   ["Risk owners approve the treatment plan and accept residual risk."],
   ["Management approves the risk acceptance criteria."],
   ["A gap analysis covers both the clauses and Annex A."],
-  ["6.1.2 and 6.1.3 define the risk process; 8.2 and 8.3 carry it out. Re-assess at least yearly (deck)."],
+  ["6.1.2 and 6.1.3 define the risk process; 8.2 and 8.3 carry it out. Re-assess at least yearly (course guidance)."],
   ["Performance measure = did we do it. Effectiveness measure = did it work."],
   ["Audit programme (many audits) ≠ audit plan (one audit) ≠ audit criteria (the reference)."],
   ["First party = internal; second party = customer; third party = certification body or regulator."],
@@ -1582,7 +1582,7 @@ const TERMS = [
   ["Continual improvement", "Ongoing improvement of the ISMS's suitability, adequacy and effectiveness."]
 ];
 
-/* ---------- Case study (illustrative company; answers cite the deck) ---------- */
+/* ---------- Case study (illustrative company; answers cite the course) ---------- */
 const CASE = [
   { s: "Initiate", q: "The CEO of Kestrel Freight likes the idea of ISO 27001 but hasn't committed any budget. What do you prepare first?", o: [
     ["A full risk assessment", false, "Risk work needs a mandate and resources first."],
@@ -1636,7 +1636,7 @@ const CASE = [
     ["Retain", false, "Retaining would mean accepting it as it is."] ], l: "c6e" },
   { s: "Plan · 6.1.3", q: "Kestrel does no outsourced software development. What happens to the Annex A control for outsourced development in the SoA?", o: [
     ["Remove it from the SoA", false, "The SoA should list Annex A controls with a justification for exclusion."],
-    ["Mark it not applicable and record why", true, "Exclusion with a justification, as in the deck's SoA example."],
+    ["Mark it not applicable and record why", true, "Exclusion with a justification, as in the SoA example in clause 6.1.3."],
     ["Implement it anyway", false, "Controls that don't modify a risk may be excluded."],
     ["Ask the auditor to decide", false, "It's the organization's decision, documented in the SoA."] ], l: "c6f" },
   { s: "Plan · 6.1.3", q: "With the new controls, the residual risk is Moderate, within the criteria. Who signs it off?", o: [
@@ -1736,12 +1736,12 @@ ${LEGEND4}
     });
   });
   h += `</tbody></table></div><p class="empty" id="reqnone" hidden>No requirement matches that word.</p>
-<p class="cap">Course wording comes from the Requirement and Explanation slides. "Standard check" entries come from ISO/IEC 27001:2022. "Lead" is study guidance.</p></section>`;
+<p class="cap">Course wording comes from each clause's Requirement and Explanation. "Standard check" entries come from ISO/IEC 27001:2022. "Lead" is study guidance.</p></section>`;
   return h;
 }
 
 function renderRoles() {
-  let h = `<section class="intro"><h2>Roles and responsibilities</h2><p>Who does what in an ISMS, from the deck. In exam questions, watch for who <i>prepares</i> something and who <i>approves</i> it.</p>
+  let h = `<section class="intro"><h2>Roles and responsibilities</h2><p>Who does what in an ISMS. In exam questions, watch for who <i>prepares</i> something and who <i>approves</i> it.</p>
 <div class="fig"><div class="scroll"><table><thead><tr><th>Output</th><th>Prepared by</th><th>Approved or decided by</th></tr></thead><tbody>` +
     DECIDES.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("") +
     `</tbody></table></div><p class="cap">"Approved or decided by" comes from the course. "Prepared by" is study guidance based on the coordinating role described in the course.</p></div><div class="roles">`;
@@ -1794,7 +1794,7 @@ function renderCase() {
   const answered = Object.keys(caseAns).length;
   const right = Object.entries(caseAns).filter(([k, i]) => CASE[k].o[i][1]).length;
   let h = `<section class="intro"><h2>Case study: Kestrel Freight</h2>
-<div class="note"><span class="tag">Illustrative case · not from the deck</span><p>Kestrel Freight is a made-up 150-person logistics company: a head office, two warehouses, an in-house shipment-tracking web service, outsourced payroll, and servers in a third-party data centre. <b>You are its lead implementer.</b> The questions follow the implementation from start to finish. Every answer is explained.</p></div>
+<div class="note"><span class="tag">Illustrative case · not from the course</span><p>Kestrel Freight is a made-up 150-person logistics company: a head office, two warehouses, an in-house shipment-tracking web service, outsourced payroll, and servers in a third-party data centre. <b>You are its lead implementer.</b> The questions follow the implementation from start to finish. Every answer is explained.</p></div>
 <div class="row"><span class="score">${answered} of ${CASE.length} answered · ${right} correct</span><button class="btn" data-act="caseReset">Start over</button></div>`;
   CASE.forEach((c, k) => {
     const a = caseAns[k];
@@ -1835,7 +1835,7 @@ const EXAMPLES = [
   { h: "Decision requested", b: `<p>Approve the EUR 97,000 budget and the project mandate. <span class="sig">Approved: __________ CEO, date ______</span></p>`,
     why: "The business case is written for top management to decide on. This approval is the output of step 1." } ],
   tryit: [ { kind: "Apply", q: "A colleague's draft has an executive summary, a cost–benefit analysis and an implementation plan. Which parts are missing?", o: [
-    ["Opportunity analysis and risk and reward analysis", true, "The deck's five parts also include these two."],
+    ["Opportunity analysis and risk and reward analysis", true, "A business case has five parts, including these two."],
     ["A Statement of Applicability", false, "The SoA comes much later, after risk treatment."],
     ["The information security policy", false, "The policy is drafted after approval, in the Plan phase."],
     ["An internal audit report", false, "There is no ISMS to audit yet."] ] } ] },
@@ -1857,14 +1857,14 @@ const EXAMPLES = [
       ["<b>A.6.3</b> Do staff receive security awareness and training?", "One onboarding slide", "<span class=\"mono\">1 → 3</span><br><span class=\"s\">gap 2</span>", "Build an awareness programme"],
       ["<b>A.8.8</b> Are technical vulnerabilities identified and fixed in time?", "Servers patched monthly; handheld scanners never", "<span class=\"mono\">2 → 3</span><br><span class=\"s\">gap 1</span>", "Extend patching to the scanners"],
       ["<b>A.8.13</b> Are backups taken and tested under an agreed policy?", "Nightly backups; restores never tested; no policy", "<span class=\"mono\">2 → 3</span><br><span class=\"s\">gap 1</span>", "Backup policy; quarterly restore test"] ]),
-    why: "Each line has a question, evidence, a current score and a target, as the deck's compliance test describes. Recording the evidence makes the score repeatable when you re-run it." },
+    why: "Each line has a question, evidence, a current score and a target, as the gap analysis compliance test describes. Recording the evidence makes the score repeatable when you re-run it." },
   { h: "Summary", b: `<div class="bars">
 <div><span>Clauses 4–10 (6 lines)</span><span class="bar"><i style="width:${0.83 / 5 * 100}%"></i><b style="left:${3 / 5 * 100}%"></b></span><span class="mono">0.8 / target 3</span></div>
 <div><span>Annex A (4 lines)</span><span class="bar"><i style="width:${1.5 / 5 * 100}%"></i><b style="left:${3 / 5 * 100}%"></b></span><span class="mono">1.5 / target 3</span></div></div>
 <p>The management system (clauses 4–10) is weaker than the technical practice: Kestrel has some controls, but no scope, policy, risk method or audit around them. This pattern is typical of first gap assessments.</p>`,
     why: "Comparing the current state with the target shows where the effort lies. The interpretation is study guidance." },
   { h: "From gaps to the action plan", b: `<p>Order the actions by <b>dependency</b>, not just by gap size:</p><ol><li>Scope (4.3), because everything else depends on it.</li><li>Policy (5.2) and the risk method (6.1.2).</li><li>Risk assessment, then the controls it calls for (A.5.15, A.8.13…).</li><li>Awareness and competence.</li><li>Internal audit (9.2). Its gap is just as large, but there is nothing to audit until the ISMS is running.</li></ol>`,
-    why: "The action plan comes from the gap analysis. The order follows the deck's 16 steps." } ],
+    why: "The action plan comes from the gap analysis. The order follows the 16 general implementation steps." } ],
   tryit: [
     { kind: "Apply", q: "\"Password rules are in a written standard on the intranet and staff were briefed. Nobody checks compliance.\" Which level?", o: [["2 Repeatable", false, "It is documented and communicated, which is more than a regular pattern."], ["3 Defined", true, "Documented and communicated, but not monitored."], ["4 Managed", false, "Managed needs monitoring and measurement."], ["5 Optimized", false, "Nothing is automated or optimized."]] },
     { kind: "Apply", q: "\"Incidents are handled by the IT lead as they come, differently each time. Nothing is written down.\" Which level?", o: [["0 Doesn't exist", false, "Incidents are handled, just not in an organized way."], ["1 Initial", true, "Ad hoc and disorganized."], ["2 Repeatable", false, "There is no regular pattern."], ["3 Defined", false, "Nothing is documented."]] },
@@ -1881,7 +1881,7 @@ const EXAMPLES = [
       ["Technological", "Ransomware groups targeting logistics firms", "Higher likelihood of attack"],
       ["Legal", "Data protection law; customer contract security clauses", "Legal and contractual requirements"],
       ["Ecological", "Warehouse B sits on a river flood plain", "Availability risk to equipment and records"] ]),
-    why: "External issues are outside the organization's control: social, technological, legal, financial and competitive factors, plus natural hazards. PESTLE is the deck's tool for them." },
+    why: "External issues are outside the organization's control: social, technological, legal, financial and competitive factors, plus natural hazards. PESTLE is the tool for finding them." },
   { h: "Internal issues and SWOT", b: T(["Strengths", "Weaknesses"], [["Small IT team that knows every system", "No documented processes; shared accounts in warehouses"]]) + T(["Opportunities", "Threats"], [["Certification qualifies Kestrel for new tenders", "Ransomware; outage at the hosting data centre"]]),
     why: "Internal issues include culture, processes, systems and capabilities. SWOT is suggested in the course." },
   { h: "Stakeholder register", b: T(["Stakeholder", "Int/Ext", "Security requirement", "Source"], [
@@ -1929,7 +1929,7 @@ const EXAMPLES = [
     ["\"The data centre is excluded so we don't need supplier controls.\"", false, "Outsourced functions must still be considered."] ] } ] },
 
 { id: "ex-policy", title: "Information security policy", phase: "Plan", clause: "5.2", lessons: ["c5b", "c5c", "c5d"],
-  intro: "A complete example of the top-level policy, built with the deck's drafting method and laid out in the deck's recommended sections.",
+  intro: "A complete example of the top-level policy, built with the five-step drafting method and laid out in the recommended policy sections.",
   when: "After scope", approves: "Top management establishes it",
   parts: [
   { h: "How the statements were chosen", b: T(["Candidate guideline", "Share&shy;holders", "Employ&shy;ees", "Customers / market", "Law / regulation", "ISO 27001", "Total"], [
@@ -1958,7 +1958,7 @@ const EXAMPLES = [
     why: "Exceptions; contacts, change procedure and consequences of breaches. Top management establishes the policy." } ],
   tryit: [
     { kind: "Apply", q: "A reviewer adds: \"Laptops use full-disk encryption with AES-256, keys stored in the TPM.\" Where should this sentence go?", o: [["Keep it in the security policy", false, "A policy doesn't name technologies or say how controls work."], ["In a cryptography topic policy, standard or procedure", true, "Detail belongs lower in the hierarchy."], ["In the scope statement", false, "Scope defines boundaries, not controls."], ["Nowhere; encryption isn't relevant", false, "It's relevant, just not at policy level."]] },
-    { kind: "Explain", q: "The first draft had no sentence about continual improvement. Is that a problem?", o: [["No, improvement is covered by clause 10", false, "The deck says the policy itself should state this commitment."], ["Yes. The policy should state top management's commitment to continual improvement", true, "So that people in scope know the principle."], ["Only if the auditor asks", false, "It's expected content, not optional."], ["No, objectives replace it", false, "Objectives and the improvement commitment are separate."]] } ] },
+    { kind: "Explain", q: "The first draft had no sentence about continual improvement. Is that a problem?", o: [["No, improvement is covered by clause 10", false, "The policy itself should state this commitment."], ["Yes. The policy should state top management's commitment to continual improvement", true, "So that people in scope know the principle."], ["Only if the auditor asks", false, "It's expected content, not optional."], ["No, objectives replace it", false, "Objectives and the improvement commitment are separate."]] } ] },
 
 { id: "ex-access", title: "Topic-specific policy: access control", phase: "Plan", clause: "5.2 · A.5.15", lessons: ["c5c"],
   intro: "Shows how a topic-specific policy is more concrete than the main policy, while the step-by-step detail still lives in procedures.",
@@ -1979,9 +1979,9 @@ const EXAMPLES = [
   when: "After scope and policy", approves: "Management approves the criteria; risk owners own the risks",
   parts: [
   { h: "Likelihood scale", b: T(["Level", "Name", "Meaning at Kestrel"], [["1", "Rare", "Less than once in 10 years"], ["2", "Unlikely", "Once in 3–10 years"], ["3", "Possible", "Once in 1–3 years"], ["4", "Likely", "About once a year"], ["5", "Frequent", "Several times a year"]]),
-    why: "Criteria for assessing likelihood. The names follow the deck's example." },
+    why: "Criteria for assessing likelihood. The names follow the course's example." },
   { h: "Impact scale", b: T(["Level", "Name", "KestrelTrack outage", "or data / legal impact"], [["1", "Insignificant", "Under 15 min", "None"], ["2", "Minor", "15–60 min", "Internal data seen by a few staff"], ["3", "Moderate", "1–8 h", "Personal data of fewer than 100 people"], ["4", "Major", "8–48 h", "Breach reportable to the regulator; customer complaint"], ["5", "Catastrophic", "Over 48 h", "Loss of a major customer"]]),
-    why: "Consequence criteria; the deck's example also uses minutes of unavailability." },
+    why: "Consequence criteria; the course's example also uses minutes of unavailability." },
   { h: "Risk level and acceptance criteria", b: `<p>Level = likelihood × impact, read from the 5 × 5 matrix in lesson 6.1.2.</p><ul><li>${LV("L")} accepted by the risk owner.</li><li>${LV("M")} accepted by the risk owner with a written justification.</li><li>${LV("H")} and ${LV("E")} must be treated. If residual risk is still High, only the CEO can accept it.</li></ul><p class="mono">Criteria approved by the management team, 10 February.</p>`,
     why: "A method for combining likelihood and impact; a maximum acceptable level; criteria authorized by management. The four-level response follows the course." },
   { h: "Risk register (excerpt, in priority order)", b: T(["ID", "Asset", "Threat", "Vulnerability", "CIA", "L", "I", "Level", "Owner"], [
@@ -2011,7 +2011,7 @@ const EXAMPLES = [
       ["R05", LV("H"), "Modify", "Add security and breach-notice clauses to the payroll contract; yearly supplier review", "5.19, 5.20, 5.22", "Preventive", "HR Lead · M5", "1×4 " + LV("H"), "<b>CEO</b>"],
       ["R03", LV("M"), "Modify", "Individual scanner logins", "5.16, 8.5", "Preventive", "Warehouse Ops · M5", "1×2 " + LV("L"), "Warehouse Ops"],
       ["R06", LV("M"), "Modify", "Full-disk encryption on laptops", "8.1, 8.24", "Preventive", "IT Ops Lead · M3", "1×3 " + LV("L"), "IT Ops Lead"] ]),
-    why: "Columns follow the deck's template: risk, level, strategy, actions, Annex A control, control type, owner, deadline. Residual risk and owner approval. R01 uses several controls together. Annex A numbers are from the 2022 standard." },
+    why: "Columns follow the course's template: risk, level, strategy, actions, Annex A control, control type, owner, deadline. Residual risk and owner approval. R01 uses several controls together. Annex A numbers are from the 2022 standard." },
   { h: "Why R05 needed the CEO", b: `<p>The payroll provider's impact stays Major (4) whatever Kestrel does, so the residual risk is still ${LV("H")}. Under the criteria only the CEO can accept a residual High. The CEO accepted it in writing, with a re-check after the supplier review.</p>`,
     why: "Acceptance based on the defined criteria, or a justified concession, is recorded. Retaining a risk by informed decision is a valid option." } ],
   tryit: [ { kind: "Apply", q: "After treatment, R05's residual risk is still High. Under Kestrel's criteria, what happens next?", o: [
@@ -2022,7 +2022,7 @@ const EXAMPLES = [
 
 { id: "ex-soa", title: "Statement of Applicability (excerpt)", phase: "Plan", clause: "6.1.3", lessons: ["c6f"],
   intro: "A full SoA lists all 93 Annex A controls plus any extra controls. These rows show the patterns you need: included, excluded and in progress.",
-  when: "After risk treatment decisions", approves: "Management (the deck doesn't specify)",
+  when: "After risk treatment decisions", approves: "Management (the course doesn't specify)",
   parts: [
   { h: "SoA rows", b: T(["Control", "Applicable", "Reason for inclusion or exclusion", "Status", "Reference"], [
       ["5.15 Access control", "Yes", "Treats R02, R03; customer contract", "In progress", "ACC-POL-01"],
@@ -2032,7 +2032,7 @@ const EXAMPLES = [
       ["8.13 Information backup", "Yes", "Treats R01", "In progress", "BCK-POL-01"],
       ["8.24 Use of cryptography", "Yes", "Treats R06; legal requirement", "Not started", "CRY-POL-01"],
       ["8.30 Outsourced development", "<b>No</b>", "Kestrel outsources no development; the risk assessment found no related risk", "n/a", "Risk register v1"] ]),
-    why: "For each control: whether it is needed, why it is included or excluded, and its implementation status. The deck's own example excludes remote working where nobody works remotely." } ],
+    why: "For each control: whether it is needed, why it is included or excluded, and its implementation status. The course's own example excludes remote working where nobody works remotely." } ],
   tryit: [ { kind: "Apply", q: "Which row would an auditor challenge?", o: [
     ["\"8.30 · No · Kestrel outsources no development\"", false, "This exclusion is justified."],
     ["\"7.4 Physical security monitoring · No\" with the reason column empty", true, "An exclusion without a justification isn't acceptable."],
@@ -2069,7 +2069,7 @@ const EXAMPLES = [
       ["Changes to the ISMS", "Affected owners", "When the change is decided", "Information Security Manager", "Email and ticket"],
       ["Certification achieved", "Customers and the market", "On award", "Sales Director", "Website and tenders"] ]),
     why: "What, when, with whom, who initiates; authorized roles and pre-approved messages for incidents; official channels and confirmation of receipt." } ],
-  tryit: [ { kind: "Apply", q: "During a breach, who may post about it on Kestrel's social media?", o: [["Any manager who knows the facts", false, "Only authorized roles communicate externally."], ["Only the roles the plan authorizes (CEO or Legal), using pre-approved messages", true, "The deck stresses assigned roles and pre-approved messages."], ["The IT team, since they found it", false, "Finding an incident doesn't authorize external communication."], ["Nobody, ever", false, "Transparency in incidents is often important."]] } ] },
+  tryit: [ { kind: "Apply", q: "During a breach, who may post about it on Kestrel's social media?", o: [["Any manager who knows the facts", false, "Only authorized roles communicate externally."], ["Only the roles the plan authorizes (CEO or Legal), using pre-approved messages", true, "A communication plan needs assigned roles and pre-approved messages."], ["The IT team, since they found it", false, "Finding an incident doesn't authorize external communication."], ["Nobody, ever", false, "Transparency in incidents is often important."]] } ] },
 
 { id: "ex-metrics", title: "Measurement plan", phase: "Check", clause: "9.1", lessons: ["c9a"],
   intro: "Each metric starts from an information need and says who measures, when, and who analyses the results.",
@@ -2134,7 +2134,7 @@ let exAns = {};
 
 function exList() {
   let h = `<section class="intro"><h2>Worked examples</h2><p>Filled-in versions of the documents an implementer produces, for the fictional company <b>Kestrel Freight</b> (the same one as in the case study). The margin note beside each section says which requirement it meets. Each example ends with a short exercise.</p>
-<div class="note"><span class="tag">Illustrative · not from the deck</span><p>The company, names and numbers are invented. The structure of every document follows the course. Use them as models, not templates to copy word for word.</p></div><div class="modlist">`;
+<div class="note"><span class="tag">Illustrative · not from the course</span><p>The company, names and numbers are invented. The structure of every document follows the course. Use them as models, not templates to copy word for word.</p></div><div class="modlist">`;
   let ph = "";
   EXAMPLES.forEach((e, k) => {
     if (e.phase !== ph) { ph = e.phase; h += `<div class="exgroup">${ph}</div>`; }
@@ -2169,7 +2169,7 @@ function exView(id) {
   let h = `<section class="intro"><div class="meta"><span class="chip clause">${e.clause}</span><span class="chip phase">${e.phase}</span><span class="step">Example ${k + 1} of ${EXAMPLES.length}</span></div>
 <h2>${e.title}</h2><p>${e.intro}</p>
 ${linkPages(`<dl class="exfacts"><div><dt>When</dt><dd>${e.when}</dd></div><div><dt>Approved by</dt><dd>${e.approves}</dd></div><div><dt>Lessons</dt><dd>${e.lessons.map(lessonLink).join(" · ")}</dd></div></dl>`)}
-<p class="tagline"><span class="tag">Illustrative · Kestrel Freight (fictional)</span> The content is invented; the structure follows the deck.</p>
+<p class="tagline"><span class="tag">Illustrative · Kestrel Freight (fictional)</span> The content is invented; the structure follows the course.</p>
 <div class="exdoc">` + e.parts.map(p => `<div class="exrow${p.wide ? " wide" : ""}"><div class="part"><h4>${p.h}</h4>${p.b}</div><aside class="why"><span class="tag">Why it's here</span><p>${linkPages(p.why)}</p></aside></div>`).join("") + `</div>
 <h3 class="display" style="font-size:1.1rem">Try it</h3>` + e.tryit.map((t, i) => exQuestion(e, t, i)).join("") + `
 <div class="foot"><span>${prev ? `<a class="btn" href="#${prev.id}" style="text-decoration:none">← ${prev.title}</a>` : `<a class="btn" href="#examples" style="text-decoration:none">← All examples</a>`}</span><span>${next ? `<a class="btn primary" href="#${next.id}" style="text-decoration:none">${next.title} →</a>` : `<a class="btn primary" href="#case" style="text-decoration:none">Try the case study →</a>`}</span></div></section>`;
@@ -2435,7 +2435,7 @@ ${sourceBlock(c)}
 <div class="simpler" id="simple-${c.id}" hidden><span class="lbl">In plain words</span>${c.simple}</div>
 <div class="row"><button class="btn" data-act="simple" data-card="${c.id}" aria-pressed="false" aria-controls="simple-${c.id}">Explain more simply</button></div>
 ${c.diagram || ""}
-${c.example ? `<details class="gen"><summary>Show an example</summary><span class="tag">Illustrative · not from the deck</span>${c.example}</details>` : ""}
+${c.example ? `<details class="gen"><summary>Show an example</summary><span class="tag">Illustrative · not from the course</span>${c.example}</details>` : ""}
 ${c.note ? `<div class="note"><span class="tag">Note</span>${c.note}</div>` : ""}
 ${implBlock(c)}
 ${prepBlock(c)}
@@ -2461,7 +2461,7 @@ function renderStart() {
   const prac = practiceList().length;
   return `<section class="intro">
 <h2>Prepare for the Lead Implementer exam</h2>
-<p>The course is broken into ${ALL.length} short lessons, viewed from the job you are training for: <b>implementing an ISMS</b>. Each lesson follows the course slides: the <b>Requirement</b>, then the course's <b>Explanation</b>, <b>Guidance</b> and <b>Methodology</b> for it. Where the slides leave something out or differ from the published standard, a <b>Checked against ISO/IEC 27001:2022</b> box says so. Every lesson also has a goal, an <b>As the implementer</b> panel (what you do, who decides, what you produce, the exam trap), a question to answer before you see the solution, and a key line from the course.</p>
+<p>The course is broken into ${ALL.length} short lessons, viewed from the job you are training for: <b>implementing an ISMS</b>. Each lesson follows the same structure: the <b>Requirement</b>, then the course's <b>Explanation</b>, <b>Guidance</b> and <b>Methodology</b> for it. Where the course leaves something out or differ from the published standard, a <b>Checked against ISO/IEC 27001:2022</b> box says so. Every lesson also has a goal, an <b>As the implementer</b> panel (what you do, who decides, what you produce, the exam trap), a question to answer before you see the solution, and a key line from the course.</p>
 <h3 class="display" style="font-size:1.05rem">Suggested route</h3>
 <ol class="route">
   <li><a href="#role">Your role as implementer</a>: what you lead, what others decide, and how the clauses connect.</li>
@@ -2476,7 +2476,7 @@ function renderStart() {
   <div class="l1"><span class="tag">From the course</span>A short quote from the course material.</div>
   <div class="l2"><span class="tag">Illustrative · not from the course</span>Examples written to make an idea concrete. They are not part of the course material.</div>
   <div class="l4"><span class="tag">Checked against ISO/IEC 27001:2022</span>Only where the course misses or misstates something. The course is the main source.</div>
-  <div class="l3"><span class="tag">Note</span>Extraction problems, or background that differs from the deck. Always labelled as such.</div>
+  <div class="l3"><span class="tag">Note</span>Corrections, or background that differs from the course. Always labelled as such.</div>
 </div>
 <p>Mark each lesson <b>Got it</b> or <b>Needs practice</b>. Lessons that need practice collect under <a href="#review">Weak spots</a>${prac ? ` (${prac} now)` : ""}. Progress is saved in this browser only.</p>
 <div class="modlist">${MODULES.map(m => `<a href="#${m.id}"><span class="n">${m.num}</span><span><span class="t">${m.title}</span><span class="d">${m.blurb}</span></span><span class="p">${modProgress(m)}/${m.cards.length}</span></a>`).join("")}</div>
